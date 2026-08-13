@@ -2,7 +2,8 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class GeminiStockApi {
-  String apiKey = "AQ.Ab8RN6LpIPXFPfjN9BNg6kbeO5J81pV6QlD6PW1olO-AcY1Dzw";
+
+String apiKey = "API_KEY";
 
   Future<Map<String, dynamic>> analyzeStock(String search) async {
 
