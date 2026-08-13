@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 
 class GeminiStockApi {
 
-String apiKey = "API_KEY";
+String apiKey = "";
 
   Future<Map<String, dynamic>> analyzeStock(String search) async {
 

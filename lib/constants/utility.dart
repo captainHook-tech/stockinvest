@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 
 class MyUtility {
 
-  static String API_KEY ="API_KEY";
+  static String API_KEY ="";
 
 
-  static String OPENAI_KEY = "API_KEY";
+  static String OPENAI_KEY = "";
 
 
   static changePage(dynamic context, dynamic screen) {

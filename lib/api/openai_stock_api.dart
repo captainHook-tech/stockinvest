@@ -2,8 +2,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class OpenAIStockApi {
-
-  String apiKey = "API_KEY";
+  String apiKey = "";
   Future<Map<String, dynamic>> analyzeStock(String search) async {
     String url = "https://api.openai.com/v1/responses";
 
